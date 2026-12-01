@@ -1,0 +1,64 @@
+{
+  "dataset": "synthetic retrieval regression v1",
+  "mode": "lexical",
+  "questions": 6,
+  "hit_at_1": 1.0,
+  "recall_at_3": 1.0,
+  "mrr_at_3": 1.0,
+  "no_match_returns_empty": true,
+  "other_owner_returns_empty": true,
+  "results": [
+    {
+      "query": "为什么引用计数无法回收循环引用？",
+      "expected": "gc-count",
+      "returned": [
+        "gc-count",
+        "gc-mark"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "标记清扫有哪些阶段？",
+      "expected": "gc-mark",
+      "returned": [
+        "gc-mark"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "LRU缓存如何淘汰页面？",
+      "expected": "lru",
+      "returned": [
+        "lru"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "BFS使用什么数据结构寻找最短路径？",
+      "expected": "bfs",
+      "returned": [
+        "bfs",
+        "lru",
+        "normalization"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "deadlock necessary conditions",
+      "expected": "deadlock",
+      "returned": [
+        "deadlock"
+      ],
+      "rank": 1
+    },
+    {
+      "query": "第二范式需要消除什么函数依赖？",
+      "expected": "normalization",
+      "returned": [
+        "normalization"
+      ],
+      "rank": 1
+    }
+  ],
+  "scope": "仅验证小型合成数据回归；不能代表真实语料准确率或本地语义模型效果。"
+}

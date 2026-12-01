@@ -1,0 +1,24 @@
+{
+  "url": "http://127.0.0.1:8004/ai-dialogue",
+  "title": "学无止境 - 多模态AI互动式教学智能体",
+  "dashboard_has_example_notice": true,
+  "dashboard_shows_static_experiment_count": true,
+  "dashboard_has_new_lesson_action": false,
+  "chat_desktop_bounds": {
+    "x": 280,
+    "y": 72,
+    "width": 1160,
+    "height": 888
+  },
+  "chat_mobile_bounds": {
+    "x": 294,
+    "y": 72,
+    "width": 82,
+    "height": 772
+  },
+  "mobile_viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "runtime_errors": []
+}

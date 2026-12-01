@@ -1,0 +1,28 @@
+{
+  "document_id": "数据结构复习题.pdf",
+  "exhaustive_evidence_labels": true,
+  "questions": [
+    {"split": "calibration", "query": "空栈先放入 1、2，弹出一次，放入 5、7，再弹出一次和放入 6。最终上下两端各是什么？", "expected": "数据结构复习题.pdf", "location": "[第 2 页]", "evidence": "栈顶元素为6，栈底元素为1"},
+    {"split": "calibration", "query": "用 5、2、9、11、8、3、7 作为叶子权值，构造哈夫曼树后总带权路径长度是多少？", "expected": "数据结构复习题.pdf", "location": "[第 5 页]", "evidence": "=120"},
+    {"split": "calibration", "query": "图 6-8 从 v1 开始按邻接矩阵做深度优先遍历，访问次序是什么？", "expected": "数据结构复习题.pdf", "location": "[第 8 页]", "evidence": "深度优先遍历序列为：v1 v2 v3 v5 v4 v6"},
+    {"split": "calibration", "query": "图 6-5 用 Prim 从 d 开始，第一条加入生成树的边和权值是什么？", "expected": "数据结构复习题.pdf", "location": "[第 13 页]", "evidence": "为(d, f)4"},
+    {"split": "calibration", "query": "以 12 为模数、冲突靠链表处理的那道散列表例题，成功查找平均需要比较几次？", "expected": "数据结构复习题.pdf", "location": "[第 20 页]", "evidence": "=16/12"},
+    {"split": "calibration", "query": "判断 1、5、7、25、21、8、8、42 和 3、9、5、8、4、17、21、6，哪一组已经是堆？", "expected": "数据结构复习题.pdf", "location": "[第 23 页]", "evidence": "序列①是堆，序列②不是堆"},
+    {"split": "calibration", "query": "斐波那契堆 decrease-key 的级联切割为什么具有常数摊还复杂度？"},
+    {"split": "calibration", "query": "用 Floyd 算法求全源最短路时，如何更新路径恢复矩阵并检测负环？"},
+    {"split": "calibration", "query": "用 Robin Hood 哈希做开放寻址时，插入过程中何时交换探测位置？"},
+    {"split": "calibration", "query": "双端队列实现滑动窗口最大值时，为什么可以丢弃队尾较小的元素？"},
+    {"split": "calibration", "query": "规范哈夫曼编码如何由码长恢复码字，文件格式需要存哪些字段？"},
+    {"split": "holdout", "query": "空队列放入 1、3，取出一个，放入 5、7，再取出一个并放入 9。剩下的首尾元素各是几？", "expected": "数据结构复习题.pdf", "location": "[第 3 页]", "evidence": "队头元素为5，队尾元素为9"},
+    {"split": "holdout", "query": "图 6-10 以 v1 为源点时，到 v6 的最短路径经过哪些点，长度是多少？", "expected": "数据结构复习题.pdf", "location": "[第 15 页]", "evidence": "v1 v6    v1 v3 v2 v6 40"},
+    {"split": "holdout", "query": "按照复习题图 6-11，哪些活动的时间余量为零？", "expected": "数据结构复习题.pdf", "location": "[第 17 页]", "evidence": "关键活动是a1、a3、a4和a5"},
+    {"split": "holdout", "query": "图 6-6 的 AOE 网中，事件 v4 最早何时发生，最晚允许何时发生？", "expected": "数据结构复习题.pdf", "location": "[第 19 页]", "evidence": "事件v4的最早开始时间是从顶点v1到v4的最长路径长度13，事件v4的最迟开始时间=min{事件v6的最迟发生时间-11, 事件v5的最迟发生时间-9}={24-11, 22-9}=13"},
+    {"split": "holdout", "query": "以 12 为枢轴，对 12、5、9、20、6、31、24 做第一趟快速排序后，枢轴左右各是什么序列？", "expected": "数据结构复习题.pdf", "location": "[第 25 页]", "evidence": "第一趟结果 ［6   5   9］12［20  31  24］"},
+    {"split": "holdout", "query": "复习题的堆排序例子里，开始做排序交换之前，大根堆建好后在数组中是什么顺序？", "expected": "数据结构复习题.pdf", "location": "[第 26 页]", "evidence": "初始建堆结果 ［31  20  24  5  6   9  12］"},
+    {"split": "holdout", "query": "带负权边的有向图上，Johnson 算法怎样重赋权后使用 Dijkstra？"},
+    {"split": "holdout", "query": "用邻接表实现 Tarjan 强连通分量时，lowlink 应在什么条件下更新？"},
+    {"split": "holdout", "query": "B+ 树删除记录后，叶节点什么时候向相邻节点借键，什么时候合并？"},
+    {"split": "holdout", "query": "外部多路归并排序如何按照内存缓冲预算选择归并路数？"},
+    {"split": "holdout", "query": "PERT 三点估计如何计算 AOE 网每项活动的期望工期和方差？"}
+  ]
+}

@@ -1,0 +1,28 @@
+.virtual-lab { min-height: 100%; background: #fff; }
+.lab-filters { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; }
+.lab-filters :deep(.el-input) { width: 220px; }
+.experiment-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.experiment-card { display: flex; flex-direction: column; padding: 24px; min-width: 0; min-height: 220px; background: #fff; border: 1px solid var(--ui-line); border-radius: 12px; cursor: pointer; text-align: left; color: var(--ui-text); transition: background .15s, border-color .15s; }
+.experiment-card:hover { background: #fcfcfa; border-color: #c7c7bf; }
+.card-top { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-bottom: 24px; }
+.card-icon { width: 36px; height: 36px; display: grid; place-items: center; color: #717168; }
+.exp-svg-icon { width: 34px; height: 34px; }
+.difficulty { font-size: 11px; color: var(--ui-muted); padding: 4px 7px; background: var(--ui-surface); border-radius: 4px; }
+.experiment-card h3 { margin: 0; font-size: 15px; font-weight: 500; line-height: 1.7; }
+.experiment-card p { margin: 8px 0 18px; font-size: 12px; color: var(--ui-muted); line-height: 1.8; }
+.experiment-enter { display: flex; align-items: center; gap: 8px; margin-top: auto; font-size: 12px; color: var(--ui-secondary); }
+.experiment-enter .el-icon { font-size: 12px; }
+.virtual-lab :deep(.experiment-fullpage) { max-width: 100%; }
+.virtual-lab :deep(.back-nav) { margin-bottom: 24px; }
+.virtual-lab :deep(.knowledge-section), .virtual-lab :deep(.experiment-section) { border: 1px solid var(--ui-line); padding: 24px; border-radius: 12px; box-shadow: none; }
+.virtual-lab :deep(.knowledge-section) { margin-bottom: 22px; }
+.virtual-lab :deep(.knowledge-section h2), .virtual-lab :deep(.experiment-section h2) { margin: 0 0 22px; font-size: 19px; font-weight: 500; color: var(--ui-text); }
+.virtual-lab :deep(.section-icon) { color: #727269; font-size: 23px; }
+.virtual-lab :deep(.knowledge-text h3) { color: var(--ui-secondary); font-size: 14px; font-weight: 500; }
+.virtual-lab :deep(.knowledge-text p), .virtual-lab :deep(.knowledge-text li) { color: #7d7d72; font-size: 13px; line-height: 1.9; }
+.virtual-lab :deep(.knowledge-visual) { background: var(--ui-surface); border-radius: 9px; }
+.virtual-lab :deep(.panel-header), .virtual-lab :deep(.practice-header) { flex-wrap: wrap; gap: 14px; }
+.virtual-lab :deep(.panel-header h3), .virtual-lab :deep(.practice-header h3) { margin: 0; font-size: 15px; font-weight: 500; color: var(--ui-text); }
+.virtual-lab :deep(.controls), .virtual-lab :deep(.cache-controls), .virtual-lab :deep(.memory-controls), .virtual-lab :deep(.network-controls), .virtual-lab :deep(.process-controls), .virtual-lab :deep(.graph-controls) { display: flex; flex-wrap: wrap; gap: 10px 0; align-items: center; }
+.virtual-lab :deep(.sorting-canvas), .virtual-lab :deep(.network-canvas), .virtual-lab :deep(.memory-container), .virtual-lab :deep(.queue-box), .virtual-lab :deep(.cpu-section) { background: #f8f8f5; border-color: var(--ui-line); border-width: 1px; border-radius: 9px; }
+@media (max-width: 1200px) { .experiment-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } .experiment-card { padding: 20px; } }

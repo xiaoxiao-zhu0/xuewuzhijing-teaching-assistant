@@ -1,0 +1,86 @@
+# 环境变量文件（包含敏感信息）
+.env
+.env.*
+!.env.example
+!.env.free-api.example
+*.pem
+*.key
+data/
+.runtime/
+.venv/
+.venv-demo/
+.pytest_cache/
+.tools/
+.codex/
+.cursorrules
+.codex_restore_backup_*/
+pip-build-tracker-*/
+pip-ephem-wheel-cache-*/
+pip-install-*/
+teaching-tests-*/
+portable-data*/
+backups/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 数据库
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+.secrets/
+
+# 上传和导出文件
+uploads/*
+!uploads/.gitkeep
+exports/*
+!exports/.gitkeep
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 日志
+*.log
+*.err
+.coverage
+htmlcov/

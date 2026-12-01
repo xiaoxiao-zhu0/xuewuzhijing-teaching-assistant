@@ -1,0 +1,499 @@
+{
+  "scope": "2026-10-19 local snapshot; offline synthetic probes and read-only aggregates",
+  "inventory": {
+    "jwt_secret_file_present": false,
+    "jwt_secret_current_process_present": false,
+    "jwt_uses_known_default_if_current_env_loaded": true,
+    "api_key_variables_present": [
+      "API_KEY",
+      "FALLBACK_API_KEY",
+      "QWEN_API_KEY"
+    ],
+    "fallback_hostname": "dashscope.aliyuncs.com",
+    "pem_private_key_files": [
+      {
+        "file": "计设.pem",
+        "private_key_header": true
+      }
+    ],
+    "databases": [
+      {
+        "file": "test.db",
+        "bytes": 172032,
+        "quick_check": "ok",
+        "counts": {
+          "user": 0,
+          "course": 0,
+          "lesson_plan": 0,
+          "dialogue": 0,
+          "knowledge_base": 0,
+          "dialogue_message": 0,
+          "simulate_class": 0,
+          "knowledge_embedding": 0,
+          "users": 0,
+          "knowledge_bases": 0,
+          "courses": 0,
+          "dialogues": 14,
+          "lesson_plans": 0,
+          "simulate_classes": 0,
+          "dialogue_messages": 46,
+          "knowledge": 0
+        }
+      },
+      {
+        "file": "data/database/test.db",
+        "bytes": 516096,
+        "quick_check": "ok",
+        "counts": {
+          "courses": 3,
+          "dialogues": 58,
+          "knowledge": 8,
+          "lesson_plans": 0,
+          "simulate_classes": 31,
+          "dialogue_messages": 180,
+          "users": 14
+        },
+        "knowledge_without_owner": 4,
+        "password_hash_lengths": [
+          [
+            64,
+            14
+          ]
+        ]
+      }
+    ],
+    "configured_database_is_sqlite": true,
+    "configured_database_matches": [
+      "data/database/test.db"
+    ],
+    "manifests": {
+      "total": 58,
+      "without_owner": 57
+    },
+    "persisted_vector_index": {
+      "direct_read_with_current_runtime_ok": false,
+      "dimensions": 1536,
+      "vectors": 15,
+      "metadata_rows": 15,
+      "metadata_without_owner": 11
+    },
+    "source_api_key_literal_candidates": [],
+    "data/uploads": {
+      "files": 23,
+      "bytes": 46089414
+    },
+    "data/courseware/interactive": {
+      "files": 16,
+      "bytes": 215220
+    },
+    "data/knowledge_base/index": {
+      "files": 2,
+      "bytes": 102285
+    },
+    "data/tasks": {
+      "files": 0,
+      "bytes": 0
+    },
+    "data/sessions": {
+      "files": 0,
+      "bytes": 0
+    },
+    "route_inventory": [
+      {
+        "file": "app/api/case_analysis.py",
+        "line": 21,
+        "method": "POST",
+        "route": "/case-analysis/generate",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/case_analysis.py",
+        "line": 33,
+        "method": "GET",
+        "route": "/case-analysis/download/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/course.py",
+        "line": 11,
+        "method": "GET",
+        "route": "/course/list",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/course.py",
+        "line": 25,
+        "method": "POST",
+        "route": "/course/add",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/course.py",
+        "line": 58,
+        "method": "PUT",
+        "route": "/course/update",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/course.py",
+        "line": 93,
+        "method": "DELETE",
+        "route": "/course/delete/{course_id}",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/courseware.py",
+        "line": 31,
+        "method": "GET",
+        "route": "/courseware/preview/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/dashboard.py",
+        "line": 7,
+        "method": "GET",
+        "route": "/dashboard/stats",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/dialogue.py",
+        "line": 10,
+        "method": "GET",
+        "route": "/dialogue/list",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/dialogue.py",
+        "line": 26,
+        "method": "GET",
+        "route": "/dialogue/detail/{dialogue_id}",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/dialogue.py",
+        "line": 45,
+        "method": "DELETE",
+        "route": "/dialogue/delete/{dialogue_id}",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/export.py",
+        "line": 35,
+        "method": "GET",
+        "route": "/courseware/export/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/feedback.py",
+        "line": 8,
+        "method": "POST",
+        "route": "/feedback/analyze",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/file.py",
+        "line": 25,
+        "method": "POST",
+        "route": "/file/parse",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/fusion.py",
+        "line": 10,
+        "method": "POST",
+        "route": "/fusion/generate_instruction",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/intent.py",
+        "line": 8,
+        "method": "POST",
+        "route": "/intent/extract",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/interactive.py",
+        "line": 37,
+        "method": "POST",
+        "route": "/interactive/game",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/interactive.py",
+        "line": 54,
+        "method": "POST",
+        "route": "/interactive/ppt-content",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/interactive.py",
+        "line": 71,
+        "method": "POST",
+        "route": "/interactive/attach",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/interactive.py",
+        "line": 92,
+        "method": "GET",
+        "route": "/interactive/list",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/knowledge.py",
+        "line": 10,
+        "method": "GET",
+        "route": "/knowledge/list",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/knowledge.py",
+        "line": 24,
+        "method": "POST",
+        "route": "/knowledge/upload",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/knowledge.py",
+        "line": 44,
+        "method": "POST",
+        "route": "/knowledge/search",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/knowledge.py",
+        "line": 62,
+        "method": "DELETE",
+        "route": "/knowledge/delete/{knowledge_id}",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/knowledge.py",
+        "line": 79,
+        "method": "PUT",
+        "route": "/knowledge/favorite/{knowledge_id}",
+        "explicit_verify_token": true,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/lesson_plan.py",
+        "line": 51,
+        "method": "POST",
+        "route": "/lessonplan/generate",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/lesson_plan.py",
+        "line": 83,
+        "method": "POST",
+        "route": "/lessonplan/generate_legacy",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/lesson_plan.py",
+        "line": 96,
+        "method": "POST",
+        "route": "/lessonplan/revise",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/lesson_plan.py",
+        "line": 110,
+        "method": "GET",
+        "route": "/lessonplan/download/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/llm.py",
+        "line": 86,
+        "method": "POST",
+        "route": "/llm/chat",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/llm.py",
+        "line": 105,
+        "method": "POST",
+        "route": "/llm/chat_stream",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/llm.py",
+        "line": 132,
+        "method": "POST",
+        "route": "/llm/json",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/ppt.py",
+        "line": 59,
+        "method": "POST",
+        "route": "/ppt/generate",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/ppt.py",
+        "line": 77,
+        "method": "POST",
+        "route": "/ppt/revise",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/ppt.py",
+        "line": 92,
+        "method": "GET",
+        "route": "/ppt/download/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/ppt.py",
+        "line": 127,
+        "method": "POST",
+        "route": "/ppt/preview/{courseware_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/ppt.py",
+        "line": 148,
+        "method": "GET",
+        "route": "/ppt/preview_image/{courseware_id}/{image_name}",
+        "explicit_verify_token": false,
+        "manual_identity_check": true
+      },
+      {
+        "file": "app/api/rag.py",
+        "line": 9,
+        "method": "POST",
+        "route": "/rag/retrieve",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/simulate_class.py",
+        "line": 11,
+        "method": "POST",
+        "route": "/simulate-class",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/simulate_class.py",
+        "line": 25,
+        "method": "POST",
+        "route": "/simulate-class/follow-up",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      },
+      {
+        "file": "app/api/task.py",
+        "line": 7,
+        "method": "GET",
+        "route": "/task/{task_id}",
+        "explicit_verify_token": false,
+        "manual_identity_check": false
+      }
+    ],
+    "python_source_syntax": {
+      "files": 62,
+      "parse_ok": true
+    }
+  },
+  "probes": {
+    "anonymous_rag": {
+      "status": 200,
+      "synthetic_owners_returned": [
+        "synthetic_alice",
+        "synthetic_bob"
+      ]
+    },
+    "fusion_without_principal": {
+      "synthetic_chunks_returned": 2,
+      "principal_argument": false
+    },
+    "guest_identity_spoof": {
+      "authenticated": false,
+      "claimed_registered_owner_accepted": true
+    },
+    "legacy_manifest_without_owner": {
+      "anonymous_allowed": true
+    },
+    "asset_copy_and_public_read": {
+      "non_media_extension_copied": true,
+      "synthetic_public_get_status": 200
+    },
+    "chunking": {
+      "input_characters": 1000,
+      "chunks": 2,
+      "tail_lengths": [
+        700,
+        380
+      ]
+    },
+    "hash_embedding_demo": [
+      {
+        "text": "如何识别并避免死锁",
+        "cosine": 1.0
+      },
+      {
+        "text": "怎样防止多个进程互相等待资源",
+        "cosine": 0.0
+      },
+      {
+        "text": "今天的食堂菜单有哪些",
+        "cosine": 0.0
+      }
+    ],
+    "embedding_demo_scope": "illustrative only; not a retrieval benchmark",
+    "post_filter_recall_loss": {
+      "authorized_documents_in_corpus": 1,
+      "authorized_documents_after_global_top8_filter": 0
+    },
+    "document_truncation": {
+      "original_characters": 20016,
+      "extracted_characters": 12007,
+      "end_marker_preserved": false
+    },
+    "pyjwt": {
+      "version": "2.10.1",
+      "JWTError_attribute_present": false
+    },
+    "invalid_token_handling": {
+      "exception_type": "AttributeError"
+    }
+  }
+}

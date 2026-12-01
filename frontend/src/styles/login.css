@@ -1,0 +1,30 @@
+.login-page { position:fixed; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:safe center; padding:36px 24px; overflow-y:auto; background:#fafaf8; }
+.login-container { flex-shrink:0; width:420px; max-width:100%; padding:30px; border:1px solid var(--ui-line); border-radius:16px; background:#fff; box-shadow:0 4px 24px #24241a04; }
+.login-header { text-align:center; padding:3px 0 22px; }
+.login-header h1 { margin:0; font-size:23px; font-weight:500; letter-spacing:2px; color:var(--ui-text); }
+.login-header p { margin:11px 0 0; color:var(--ui-muted); font-size:12px; }
+.login-tabs :deep(.el-tabs__nav) { width:100%; }
+.login-tabs :deep(.el-tabs__item) { flex:1; width:50%; text-align:center; font-size:14px; }
+.login-tabs :deep(.el-tabs__header) { margin-bottom:26px; }
+.login-form :deep(.el-form-item) { margin-bottom:20px; }
+.login-form :deep(.el-input__wrapper) { min-height:40px; }
+.login-form :deep(.el-input__inner) { font-size:13px; }
+.login-options { display:flex; align-items:center; justify-content:space-between; width:100%; gap:10px; margin-top:-4px; }
+.session-hint { font-size:11px; color:var(--ui-muted); }
+.text-link { padding:0; border:0; background:transparent; color:var(--ui-secondary); font-size:12px; cursor:pointer; }
+.text-link:hover { color:var(--ui-text); text-decoration:underline; }
+.inline-link { font-size:12px; text-decoration:underline; text-underline-offset:3px; }
+.login-btn, .guest-btn, .back-btn { width:100%; font-weight:400; }
+.login-btn { height:40px; }
+.login-form :deep(.el-checkbox) { align-items:flex-start; height:auto; white-space:normal; }
+.login-form :deep(.el-checkbox__input) { margin-top:5px; }
+.login-form :deep(.el-checkbox__label) { font-size:12px; line-height:1.8; }
+.account-hint { margin:0; color:#9c9c91; font-size:11px; line-height:1.8; }
+.guest-login { margin-top:24px; }
+.guest-btn { background:#fff; color:var(--ui-secondary); border-color:var(--ui-line-strong); }
+.divider-text { color:#aaa99e; font-size:11px; }
+.guest-tip { margin:12px 5px 0; color:var(--ui-muted); font-size:11px; line-height:1.8; text-align:center; }
+.login-footer { flex-shrink:0; margin-top:22px; color:#aaa99e; font-size:11px; }
+.login-footer p { margin:0; }
+.guest-restricted-alert, .auth-error { margin-bottom:20px; }
+.account-info { margin:0; color:var(--ui-secondary); font-size:13px; line-height:1.95; }

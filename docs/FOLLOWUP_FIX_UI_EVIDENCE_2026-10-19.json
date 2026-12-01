@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-19",
+  "backend": {
+    "tests": 35,
+    "failures": 0,
+    "errors": 0,
+    "isolated_database": true,
+    "real_model_requests": false
+  },
+  "browser_runs": [
+    {
+      "url": "http://127.0.0.1:8004",
+      "browser": "Edge / Playwright",
+      "reason": "Browser plugin not available",
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "checks": {
+        "pageIdentity": true,
+        "notBlank": true,
+        "noFrameworkOverlay": true,
+        "modeVisibleBeforeInput": true,
+        "createProject": true,
+        "detachPreservesOriginal": true,
+        "deleteOriginal": true,
+        "truthfulTemplateLabel": true,
+        "savedArtifactLink": true,
+        "singleSlideEditPreservesOtherSlides": true,
+        "versionRestore": true,
+        "downloadAndBundle": true,
+        "crossTabIdentityLock": true
+      },
+      "screenshots": [
+        "teaching-fixed-desktop-welcome-1440.png",
+        "teaching-fixed-desktop-editor-1440.png"
+      ],
+      "consoleErrors": [],
+      "status": "passed",
+      "screenshots_kept_outside_source_tree": true
+    },
+    {
+      "url": "http://127.0.0.1:8004",
+      "browser": "Edge / Playwright",
+      "reason": "Browser plugin not available",
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "checks": {
+        "pageIdentity": true,
+        "notBlank": true,
+        "noFrameworkOverlay": true,
+        "modeVisibleBeforeInput": true,
+        "createProject": true,
+        "detachPreservesOriginal": true,
+        "deleteOriginal": true,
+        "truthfulTemplateLabel": true,
+        "savedArtifactLink": true,
+        "singleSlideEditPreservesOtherSlides": true,
+        "versionRestore": true,
+        "downloadAndBundle": true,
+        "crossTabIdentityLock": true
+      },
+      "screenshots": [
+        "teaching-fixed-desktop-welcome-1280.png",
+        "teaching-fixed-desktop-editor-1280.png"
+      ],
+      "consoleErrors": [],
+      "status": "passed",
+      "screenshots_kept_outside_source_tree": true
+    }
+  ],
+  "limits": [
+    "No mobile acceptance testing per user instruction",
+    "Text preview only; Office image conversion not invoked",
+    "No real teacher interview or model quality assessment"
+  ]
+}

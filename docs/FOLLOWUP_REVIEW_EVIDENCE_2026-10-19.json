@@ -1,0 +1,35 @@
+{
+  "explicit_keyword_retrieval": {
+    "hits": 1,
+    "first_title": "操作系统笔记"
+  },
+  "paraphrase_without_shared_terms": {
+    "hits": 0,
+    "scope": "handcrafted lexical limitation example, not a benchmark"
+  },
+  "followup_without_standalone_query": {
+    "hits": 0
+  },
+  "warm_retrieval_tokenize_calls": {
+    "document_count": 2,
+    "calls": 3,
+    "scope": "one query plus every candidate chunk retokenized"
+  },
+  "mocked_local_model_failure": {
+    "instruction_returned": true,
+    "reported_mode": "local",
+    "reported_is_template": false,
+    "scope": "local endpoint fully mocked; no external call"
+  },
+  "cross_page_citation": {
+    "chunks": 1,
+    "first_location": "[第 2 页]",
+    "first_chunk_contains_both_pages": true
+  },
+  "attachment_delete_when_file_locked": {
+    "http_status": 500,
+    "database_row_exists": false,
+    "raw_file_exists": true,
+    "scope": "fully disposable upload and database"
+  }
+}
