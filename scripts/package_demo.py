@@ -9,6 +9,7 @@ FILES = ('README.md', 'QUICKSTART.md', '.env.example', '.env.free-api.example', 
          'requirements.txt', 'requirements-dev.txt', 'requirements-local-models.txt', 'pytest.ini',
          'frontend/index.html', 'frontend/package.json', 'frontend/package-lock.json', 'frontend/vite.config.js',
          'docs/LOCAL_DEMO.md', 'docs/FREE_API.md', 'docs/FREE_LOCAL_MODELS.md', 'README_QWEN.md', 'docs/OPTIMIZATION_NOTES.md', 'docs/rag-regression-2026-10-19.json',
+         'docs/images/ai-dialogue-demo.png',
          'docs/FIXES_AND_USAGE_2026-10-19.md', 'docs/FOLLOWUP_FIX_EVIDENCE_2026-10-19.json',
          'docs/FOLLOWUP_FIX_UI_EVIDENCE_2026-10-19.json',
          'docs/TEACHER_INTERVIEW_PLAYBOOK_2026-10-19.md')
